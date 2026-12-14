@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @lucianopeixoto.
-- 👀 I’m interested in Electronics, Networks, Firmware Development and IoT.
+- 👀 I’m interested in Electronics, Networks, Firmware Development, Telecommunications, and IoT.
 
 
 <!---
